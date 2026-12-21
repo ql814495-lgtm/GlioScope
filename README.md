@@ -2,6 +2,10 @@
 
 GlioScope is a deep learning framework for the integrated diagnosis of adult-type diffuse glioma under the 2021 WHO classification. It predicts the tumour subtype and then the grade from haematoxylin and eosin whole-slide images and four omics data types (gene expression, somatic mutation, copy number and DNA methylation).
 
+![The GlioScope framework](docs/framework.png)
+
+*The GlioScope framework. Whole-slide images are tiled and encoded by CONCH, four omics data types are compressed by a masked variational autoencoder, the two streams are fused by bidirectional cross-attention, and cascade heads predict the subtype and then the grade.*
+
 The framework has four models.
 
 | Model | Input | Description |
