@@ -1,0 +1,6 @@
+patients                        246
+six-class accuracy              0.752
+subtype accuracy                0.980
+grade accuracy, astrocytoma     0.512  (n = 82)
+grade accuracy, oligodendroglioma 0.761  (n = 67)
+predictions written to demo/demo_predictions.csv

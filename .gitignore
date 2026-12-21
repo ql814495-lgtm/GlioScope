@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+data/
+work/
+weights/conch/
+fonts/
+*.svs
+*.h5
+patch_cache/
+glioscope/runs/
+glioscope/dataset_v2/
+demo/demo_predictions.csv

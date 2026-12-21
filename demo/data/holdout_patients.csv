@@ -1,0 +1,247 @@
+patient_id,Study,WHO2021_class,n_slides
+TCGA-CS-5390,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-CS-6186,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DB-5270,Brain Lower Grade Glioma,Astro_G3,2
+TCGA-DB-5274,Brain Lower Grade Glioma,Oligo_G3,2
+TCGA-DB-A4X9,Brain Lower Grade Glioma,Astro_G2,2
+TCGA-DB-A4XF,Brain Lower Grade Glioma,Astro_G3,2
+TCGA-DH-5141,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DH-A669,Brain Lower Grade Glioma,Oligo_G3,2
+TCGA-DH-A7US,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-5854,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-5870,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-5871,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-5872,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-5874,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-6393,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-6394,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-6395,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-6397,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-6399,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-6400,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-6401,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-6402,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-6403,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-6405,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-6406,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-6407,Brain Lower Grade Glioma,Astro_G4,1
+TCGA-DU-6408,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-6410,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-7006,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-7007,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7008,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7009,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-7011,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7012,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-7015,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7018,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-7019,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-7290,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-7292,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-7294,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-7298,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-7299,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-7300,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-7301,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7304,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-7306,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-7309,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-8158,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-8161,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-8165,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-8166,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-8168,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-A5TT,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-A5TU,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-A5TW,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-A6S2,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-A6S3,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-A6S6,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-DU-A6S7,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-DU-A6S8,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-A76K,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-A76L,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-DU-A7T6,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-DU-A7TA,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-DU-A7TJ,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-E1-A7YD,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-E1-A7YO,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-E1-A7YY,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-E1-A7Z2,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-F6-A8O3,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-FG-5962,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-FG-5963,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-FG-5965,Brain Lower Grade Glioma,Astro_G4,1
+TCGA-FG-6688,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-FG-6689,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-FG-6690,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-FG-7634,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-FG-8185,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-FG-A4MT,Brain Lower Grade Glioma,Astro_G2,6
+TCGA-FG-A4MX,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-FG-A6IZ,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-FG-A70Y,Brain Lower Grade Glioma,Astro_G4,1
+TCGA-FG-A713,Brain Lower Grade Glioma,Oligo_G2,5
+TCGA-FG-A87N,Brain Lower Grade Glioma,Astro_G4,1
+TCGA-HT-7468,Brain Lower Grade Glioma,Oligo_G3,9
+TCGA-HT-7480,Brain Lower Grade Glioma,Oligo_G2,5
+TCGA-HT-7482,Brain Lower Grade Glioma,Astro_G2,9
+TCGA-HT-7606,Brain Lower Grade Glioma,Astro_G2,2
+TCGA-HT-7607,Brain Lower Grade Glioma,Oligo_G2,17
+TCGA-HT-7608,Brain Lower Grade Glioma,Oligo_G2,9
+TCGA-HT-7609,Brain Lower Grade Glioma,Astro_G3,5
+TCGA-HT-7610,Brain Lower Grade Glioma,Astro_G2,3
+TCGA-HT-7611,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HT-7616,Brain Lower Grade Glioma,Oligo_G3,2
+TCGA-HT-7676,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HT-7681,Brain Lower Grade Glioma,Oligo_G2,4
+TCGA-HT-7686,Brain Lower Grade Glioma,Astro_G3,3
+TCGA-HT-7689,Brain Lower Grade Glioma,Astro_G2,3
+TCGA-HT-7692,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-HT-7855,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HT-7858,Brain Lower Grade Glioma,Astro_G2,4
+TCGA-HT-7875,Brain Lower Grade Glioma,Oligo_G2,2
+TCGA-HT-7877,Brain Lower Grade Glioma,Oligo_G2,6
+TCGA-HT-7884,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HT-8012,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-HT-8106,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HT-8108,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HT-8111,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HT-8114,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HT-8563,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HT-A4DS,Brain Lower Grade Glioma,GBM_G4,2
+TCGA-HT-A4DV,Brain Lower Grade Glioma,Oligo_G3,2
+TCGA-HT-A5RC,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-HT-A74H,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-HT-A74L,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-HW-7489,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HW-7495,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-HW-8319,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-HW-8322,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-HW-A5KJ,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-HW-A5KK,Brain Lower Grade Glioma,GBM_G4,1
+TCGA-HW-A5KL,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-HW-A5KM,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-P5-A737,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-P5-A781,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-QH-A65R,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-QH-A65S,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-QH-A65V,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-QH-A65X,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-QH-A65Z,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-QH-A6CZ,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-R8-A6MK,Brain Lower Grade Glioma,Oligo_G2,15
+TCGA-R8-A6MO,Brain Lower Grade Glioma,Oligo_G2,14
+TCGA-S9-A6WO,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-S9-A6WP,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-S9-A6WQ,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-S9-A7IY,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-S9-A7IZ,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-S9-A7J0,Brain Lower Grade Glioma,Astro_G4,1
+TCGA-S9-A7J1,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-S9-A7J2,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-S9-A7J3,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-S9-A7QW,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-S9-A7QY,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-S9-A7QZ,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-S9-A7R1,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-S9-A7R4,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-S9-A7R7,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-S9-A7R8,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-TM-A7CF,Brain Lower Grade Glioma,Astro_G2,3
+TCGA-TM-A84I,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-TM-A84O,Brain Lower Grade Glioma,Oligo_G3,1
+TCGA-TM-A84T,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-TQ-A7RF,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-TQ-A7RG,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-TQ-A7RH,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-TQ-A7RI,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-TQ-A7RJ,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-TQ-A7RK,Brain Lower Grade Glioma,Astro_G2,3
+TCGA-TQ-A7RM,Brain Lower Grade Glioma,Astro_G3,1
+TCGA-TQ-A7RN,Brain Lower Grade Glioma,Oligo_G2,2
+TCGA-TQ-A7RO,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-TQ-A7RQ,Brain Lower Grade Glioma,Oligo_G2,1
+TCGA-TQ-A7RR,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-TQ-A7RV,Brain Lower Grade Glioma,Astro_G2,2
+TCGA-TQ-A7RW,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-TQ-A8XE,Brain Lower Grade Glioma,Astro_G2,2
+TCGA-VV-A829,Brain Lower Grade Glioma,Oligo_G3,3
+TCGA-WY-A85D,Brain Lower Grade Glioma,Astro_G2,1
+TCGA-02-0003,Glioblastoma multiforme,GBM_G4,3
+TCGA-02-0033,Glioblastoma multiforme,GBM_G4,1
+TCGA-02-0047,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-0125,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0130,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0139,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0141,Glioblastoma multiforme,GBM_G4,5
+TCGA-06-0145,Glioblastoma multiforme,GBM_G4,5
+TCGA-06-0152,Glioblastoma multiforme,GBM_G4,9
+TCGA-06-0169,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-0171,Glioblastoma multiforme,GBM_G4,5
+TCGA-06-0190,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-0210,Glioblastoma multiforme,GBM_G4,5
+TCGA-06-0211,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0875,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0876,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0877,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-0878,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-1084,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-1087,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-1800,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-1801,Glioblastoma multiforme,GBM_G4,2
+TCGA-06-5412,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-5415,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-5418,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-5858,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-6388,Glioblastoma multiforme,GBM_G4,1
+TCGA-06-6390,Glioblastoma multiforme,GBM_G4,1
+TCGA-12-0670,Glioblastoma multiforme,GBM_G4,4
+TCGA-12-0818,Glioblastoma multiforme,Astro_G4,5
+TCGA-12-0819,Glioblastoma multiforme,GBM_G4,3
+TCGA-12-0820,Glioblastoma multiforme,GBM_G4,1
+TCGA-12-0821,Glioblastoma multiforme,GBM_G4,3
+TCGA-12-0822,Glioblastoma multiforme,GBM_G4,5
+TCGA-12-0826,Glioblastoma multiforme,GBM_G4,3
+TCGA-12-0827,Glioblastoma multiforme,Astro_G4,3
+TCGA-12-0828,Glioblastoma multiforme,GBM_G4,3
+TCGA-12-0829,Glioblastoma multiforme,GBM_G4,2
+TCGA-12-1089,Glioblastoma multiforme,GBM_G4,3
+TCGA-12-1093,Glioblastoma multiforme,GBM_G4,2
+TCGA-14-0786,Glioblastoma multiforme,GBM_G4,3
+TCGA-14-0787,Glioblastoma multiforme,GBM_G4,2
+TCGA-14-0871,Glioblastoma multiforme,GBM_G4,3
+TCGA-14-1034,Glioblastoma multiforme,GBM_G4,3
+TCGA-14-1037,Glioblastoma multiforme,GBM_G4,2
+TCGA-14-1396,Glioblastoma multiforme,GBM_G4,1
+TCGA-14-1451,Glioblastoma multiforme,GBM_G4,7
+TCGA-14-1453,Glioblastoma multiforme,GBM_G4,4
+TCGA-14-1455,Glioblastoma multiforme,GBM_G4,2
+TCGA-14-1795,Glioblastoma multiforme,GBM_G4,7
+TCGA-14-1821,Glioblastoma multiforme,Astro_G4,3
+TCGA-14-1827,Glioblastoma multiforme,GBM_G4,2
+TCGA-15-1444,Glioblastoma multiforme,Astro_G4,2
+TCGA-19-1385,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-1387,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-1388,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-1389,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-1390,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-1791,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-2624,Glioblastoma multiforme,GBM_G4,1
+TCGA-19-2625,Glioblastoma multiforme,GBM_G4,1
+TCGA-26-5134,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-1830,Glioblastoma multiforme,GBM_G4,3
+TCGA-27-1831,Glioblastoma multiforme,GBM_G4,4
+TCGA-27-1832,Glioblastoma multiforme,GBM_G4,4
+TCGA-27-1834,Glioblastoma multiforme,GBM_G4,2
+TCGA-27-1835,Glioblastoma multiforme,GBM_G4,2
+TCGA-27-1837,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-2519,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-2521,Glioblastoma multiforme,Astro_G4,1
+TCGA-27-2523,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-2524,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-2526,Glioblastoma multiforme,GBM_G4,1
+TCGA-27-2528,Glioblastoma multiforme,GBM_G4,1
+TCGA-41-2571,Glioblastoma multiforme,GBM_G4,1
+TCGA-41-2572,Glioblastoma multiforme,GBM_G4,1
+TCGA-41-4097,Glioblastoma multiforme,GBM_G4,1
